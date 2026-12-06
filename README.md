@@ -439,9 +439,8 @@ The baseline model therefore provides the foundation for a broader electricity d
 
 **Javier Morande Gonzalez**
 
-Second-year Bachelor of Information Sciences student majoring in Data
-Science, with interests in artificial intelligence, data analytics and
-software development.  
+Bachelor of Information Sciences  
+Major: Data Science | Artificial Intelligence  
 
 Massey University, New Zealand  
 Project completed: End of first year studies,December 2026  
