@@ -255,11 +255,13 @@ Industrial and commercial demand account for most of MBIE’s projected
 growth between 2025 and 2035. This provides context for the difference
 between the project central forecast and the MBIE national benchmark.
 
-## Future Project Expansion
+## Future Extensions
 
-### Phase 2 — Electric Vehicle Electricity Demand
+### EV electricity demand analysis — complete
 
-Future research will investigate the potential impact of electric vehicle adoption on New Zealand's electricity demand.
+The project estimates additional EV electricity demand for 2026–2035
+using the Ministry of Transport Vehicle Fleet Model's slow, base and
+fast uptake scenarios.
 
 The analysis will incorporate:
 
@@ -272,11 +274,14 @@ The analysis will incorporate:
 - Residential and commercial charging patterns.
 - Low, central and high EV adoption scenarios.
 
-The objective is to estimate additional annual electricity demand associated with transport electrification.
+The analysis produces annual EV electricity growth and lower, central
+and higher national demand cases.
 
-### Phase 3 — Data Centre Electricity Demand
+### Data centre electricity demand analysis — complete
 
-Future research will investigate the electricity requirements associated with data centre expansion, artificial intelligence and cloud computing.
+The project estimates data centre electricity growth for 2026–2035 using
+MBIE's EDGS 2024 assumptions and its Constraint, Reference, Environmental,
+Growth and Innovation scenarios.
 
 The analysis will incorporate:
 
@@ -286,10 +291,16 @@ The analysis will incorporate:
 - Computing infrastructure electricity requirements.
 - Facility utilisation rates.
 - Cooling system electricity requirements.
-- Power Usage Effectiveness (PUE).
-- Low, central and high expansion scenarios.
+- Low, central and high national demand scenarios.
 
-The objective is to quantify the potential additional electricity demand associated with digital infrastructure development in New Zealand.
+The analysis compares the data centre scenarios with the national
+baseline and the EV adjustments.
+
+### Industrial electrification — future extension
+
+Industrial electrification is retained as a future extension. It would
+require additional assumptions about fuel switching and sector demand
+before it can be added to the integrated forecast.
 
 ### Phase 4 — Integrated Electricity Demand Forecasting
 
