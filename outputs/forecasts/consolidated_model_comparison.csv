@@ -1,0 +1,5 @@
+Model,CV MAPE (%),Holdout MAE (GWh),Holdout RMSE (GWh),Holdout MAPE (%)
+Naive Baseline,1.68,779.0,807.17,1.94
+RF - 3 Lags,1.56,322.52,366.26,0.8
+RF + Population,1.44,384.11,421.62,0.96
+RF + Population + GDP,1.33,381.12,418.94,0.95
