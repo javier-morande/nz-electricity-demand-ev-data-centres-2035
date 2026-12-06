@@ -1,36 +1,35 @@
-# New Zealand Electricity Demand Forecasting to 2050
+# New Zealand Electricity Demand Forecasting to 2035
 
 ## Project Aim
 
-The aim of this project is to develop, evaluate and compare
+The completed phase of this project develops, evaluates and compares
 statistical and machine learning models to forecast New Zealand's
-annual electricity consumption through to 2050.
+annual electricity consumption from 2026 to 2035.
 
-The project will investigate how key factors, including GDP,
-population growth, electric vehicle adoption, industrial
-electrification, electricity prices and data centre expansion,
-influence national electricity demand.
+The analysis uses historical electricity consumption, population and
+real GDP to establish a national machine learning baseline. It then
+examines how electric vehicle uptake and data centre expansion could
+change demand under alternative scenarios.
 
 Historical datasets from New Zealand government sources will be
 integrated and analysed to identify long-term trends, relationships
 between variables and changes in electricity consumption patterns.
 
-Statistical forecasting methods and machine learning algorithms
-will be developed and evaluated using chronological validation
-and appropriate forecasting accuracy metrics.
+Statistical forecasting methods and machine learning algorithms are
+evaluated using chronological validation and forecasting accuracy
+metrics. The selected Random Forest provides the national baseline.
 
-The project will construct low, medium and high electricity
-demand scenarios based on alternative assumptions about economic
-growth, population change, technological adoption and electrification.
+The project constructs lower, central and higher demand scenarios using
+alternative EV uptake and data centre assumptions. The scenarios are
+compared with MBIE's Electricity Demand and Generation Scenarios (EDGS)
+2024 national Reference projection.
 
-The resulting forecasts will be compared with the Ministry of
-Business, Innovation and Employment's Electricity Demand and
-Generation Scenarios (EDGS 2024).
+Industrial electrification, energy efficiency, electricity prices and
+an integrated forecast through 2050 remain possible future extensions.
 
 ## Ultimate Objective
 
-To produce a transparent, reproducible and evidence-based
-forecasting framework that estimates New Zealand's annual
-electricity demand through to 2050 and provides insights into
-the economic, demographic and technological factors shaping
-the country's future electricity requirements.
+To produce a transparent, reproducible and evidence-based framework
+for estimating New Zealand's annual electricity demand, while showing
+how EV adoption and data centre expansion may affect the 2026–2035
+outlook. The framework is designed to support future extension to 2050.
