@@ -3,7 +3,7 @@
 **Project:** Statistical and Machine Learning Forecasting  
 **Target:** Annual Electricity Demand (GWh)  
 **Forecast Horizon:** 2050  
-**Status:** In Progress
+**Status:** 2026–2035 analysis complete; 2050 extension planned
 
 ---
 
@@ -13,77 +13,76 @@
 - [x] Download five government datasets
 - [x] Create project folder structure
 - [x] Organise raw datasets
-- [ ] Configure Python environment
-- [ ] Create first Jupyter Notebook
+- [x] Configure Python environment
+- [x] Create first Jupyter Notebook
 
 ### Phase 2 — Data Exploration
-- [ ] Inspect historical electricity consumption
-- [ ] Inspect GDP and population data
-- [ ] Inspect electric vehicle projections
-- [ ] Inspect EDGS assumptions
-- [ ] Inspect EDGS results
-- [ ] Identify variables and date ranges
+- [x] Inspect historical electricity consumption
+- [x] Inspect GDP and population data
+- [x] Inspect electric vehicle projections
+- [x] Inspect EDGS assumptions
+- [x] Inspect EDGS results
+- [x] Identify variables and date ranges
 
 ### Phase 3 — Data Cleaning
-- [ ] Extract historical electricity consumption
-- [ ] Clean GDP and population data
-- [ ] Standardise dates and measurement units
-- [ ] Handle missing values
-- [ ] Combine historical datasets
-- [ ] Export cleaned dataset
+- [x] Extract historical electricity consumption
+- [x] Clean GDP and population data
+- [x] Standardise dates and measurement units
+- [x] Handle missing values
+- [x] Combine historical datasets
+- [x] Export cleaned dataset
 
 ### Phase 4 — Exploratory Data Analysis
-- [ ] Visualise historical electricity demand
-- [ ] Analyse annual demand growth
-- [ ] Investigate GDP relationships
-- [ ] Investigate population relationships
-- [ ] Calculate correlations
-- [ ] Identify long-term trends
+- [x] Visualise historical electricity demand
+- [x] Analyse annual demand growth
+- [x] Investigate GDP relationships
+- [x] Investigate population relationships
+- [x] Calculate correlations
+- [x] Identify long-term trends
 
 ### Phase 5 — Feature Engineering
-- [ ] Create GDP growth features
-- [ ] Create population growth features
-- [ ] Calculate electricity demand per capita
-- [ ] Create lagged demand features
-- [ ] Select modelling variables
+- [x] Create GDP growth features
+- [x] Create population growth features
+- [x] Calculate electricity demand per capita
+- [x] Create lagged demand features
+- [x] Select modelling variables
 
 ### Phase 6 — Statistical Modelling
-- [ ] Develop baseline forecast
-- [ ] Train multiple linear regression
-- [ ] Train ARIMA model
-- [ ] Evaluate statistical models
+- [x] Develop baseline forecast
+- [x] Train multiple linear regression
+- [x] Train ARIMA model
+- [x] Evaluate statistical models
 
 ### Phase 7 — Machine Learning
-- [ ] Train Random Forest
-- [ ] Train Gradient Boosting / XGBoost
-- [ ] Tune model hyperparameters
-- [ ] Evaluate machine learning models
+- [x] Train Random Forest
+- [x] Train Gradient Boosting / XGBoost
+- [x] Tune model hyperparameters
+- [x] Evaluate machine learning models
 
 ### Phase 8 — Model Evaluation
-- [ ] Perform time-based validation
-- [ ] Calculate MAE
-- [ ] Calculate RMSE
-- [ ] Calculate MAPE
-- [ ] Compare model performance
-- [ ] Select forecasting approach
+- [x] Perform time-based validation
+- [x] Calculate MAE
+- [x] Calculate RMSE
+- [x] Calculate MAPE
+- [x] Compare model performance
+- [x] Select forecasting approach
 
 ### Phase 9 — Forecasting to 2050
-- [ ] Prepare future GDP projections
-- [ ] Prepare future population projections
-- [ ] Prepare EV adoption scenarios
-- [ ] Incorporate electrification assumptions
-- [ ] Generate low-demand scenario
-- [ ] Generate central-demand scenario
-- [ ] Generate high-demand scenario
-- [ ] Visualise forecasts through 2050
+- [x] Prepare future GDP projections
+- [x] Prepare future population projections
+- [x] Prepare EV adoption scenarios for 2026–2035
+- [x] Generate lower, central and higher EV/data centre scenarios for 2026–2035
+- [x] Visualise forecasts through 2035
+- [ ] Extend integrated scenarios through 2050
+- [ ] Model industrial electrification (future extension)
 
 ### Phase 10 — Results and Documentation
-- [ ] Compare forecasts against MBIE EDGS 2024
-- [ ] Analyse forecast uncertainty
-- [ ] Produce final visualisations
-- [ ] Write project conclusions
-- [ ] Complete README.md
-- [ ] Publish project to GitHub
+- [x] Compare forecasts against MBIE EDGS 2024
+- [x] Analyse forecast uncertainty
+- [x] Produce final visualisations
+- [x] Write project conclusions
+- [x] Complete README.md
+- [x] Publish project to GitHub
 
 ---
 
@@ -91,9 +90,9 @@
 
 **Current Phase:** EV and data centre scenario analysis completed
 
-**Current Task:** Finalise documentation and prepare the project for GitHub.
+**Current Task:** Maintain the published project and consider the optional 2050 extension.
 
-**Next Phase:** Extend the analysis to industrial electrification if required.
+**Next Phase:** Extend integrated scenarios through 2050 if required.
 
 Notebook 09 contains the selected 2026–2035 baseline and an exploratory
 forecast through 2050. The scenario analysis will start with 2026–2035;
@@ -126,23 +125,23 @@ extending integrated scenarios through 2050 remains part of the project aim.
 
 ### Data to find or verify
 
-- [ ] Identify EV numbers or electric kilometres travelled by year and scenario.
-- [ ] Find or verify EV electricity use per kilometre and charging losses.
-- [ ] Identify existing and projected data centre electricity demand.
+- [x] Identify EV numbers or electric kilometres travelled by year and scenario.
+- [x] Find or verify EV electricity use per kilometre and charging losses.
+- [x] Identify existing and projected data centre electricity demand.
 - [ ] Identify industrial fuel switching and associated electricity demand (future extension).
-- [ ] Document low, central and high assumptions and their sources.
+- [x] Document low, central and high assumptions and their sources.
 - [ ] Assess demand already represented in the historical baseline and document any remaining double-counting risk.
-- [ ] Check units, years and demand definitions before comparing with EDGS.
+- [x] Check units, years and demand definitions before comparing with EDGS.
 
 ### Notebook 10 workflow
 
-- [ ] Load and validate the 2026–2035 baseline forecast.
-- [ ] Inspect the vehicle fleet workbook, including years, scenarios and units.
-- [ ] Estimate EV electricity demand using documented assumptions.
+- [x] Load and validate the 2026–2035 baseline forecast.
+- [x] Inspect the vehicle fleet workbook, including years, scenarios and units.
+- [x] Estimate EV electricity demand using documented assumptions.
 - [x] Investigate data centre demand.
 - [ ] Investigate industrial electrification demand (future extension).
-- [ ] Develop and visualise low, central and high scenarios.
-- [ ] Compare compatible results with EDGS 2024 and discuss uncertainty.
+- [x] Develop and visualise low, central and high scenarios.
+- [x] Compare compatible results with EDGS 2024 and discuss uncertainty.
 - [x] Document methods, sources, limitations and conclusions for GitHub.
 
 ---
